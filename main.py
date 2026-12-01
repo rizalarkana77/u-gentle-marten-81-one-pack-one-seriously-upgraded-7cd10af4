@@ -16,11 +16,11 @@ MAX_CHARS = 1000
 
 RECIPE = """Garlic-Butter Kecap Bowl
 Base: 1 pack instant noodles (80g) + seasoning/oil.
-Broth boost: 1 tbsp butter, 2 garlic cloves minced, 1 tsp kecap manis, 1 tsp lime juice, 1/2 tsp chilli flakes, 400ml water.
+Broth boost: 1 tbsp butter, 2 garlic cloves minced, 1 tsp kecap manis, 1 tsp lime juice, 1/2 tsp chilli flakes, 1/2 tsp sesame oil, 400ml water.
 Protein: 60g cooked chicken, shredded. Veg: 40g bok choy, 1 tomato (80g) wedged. Egg: 1. Toppings: 1 tbsp fried shallots, 1 spring onion, 1 lime wedge.
-Cook: 1) Boil 400ml water, high heat. Egg in 6 min; peel. 2) Same water, medium: noodles + bok choy 2 min 30s; tomato last 30s. 3) Meanwhile, low: butter + garlic 1 min till golden; add seasoning, oil, kecap, chilli, 20s. 4) Drain, keep 60ml water. Toss noodles in garlic butter + kept water, high, 30s. 5) Bowl: noodles, chicken, veg, jammy egg, shallots, spring onion, lime.
+Cook: 1) 400ml water, high: egg 6 min; peel. 2) Same water, medium: noodles+bok choy 2m30s; tomato last 30s. 3) Low: butter+garlic 1 min till golden; add seasoning, oils, kecap, chilli 20s. 4) Drain, keep 60ml water; toss in garlic butter, high, 30s. 5) Bowl with chicken, veg, jammy egg, shallots, spring onion, lime.
 Variations: A) Tuna: 50g canned tuna, double lime. B) Peanut: 1 tbsp peanut butter in kept water, no kecap.
-Tips: 1) Noodles out 30s early; hot butter finishes them — never soggy. 2) Lime last keeps it bright. 3) 6-min egg: jammy, rich, not heavy. Serve at once."""
+Tips: 1) Noodles out 30s early; hot butter finishes — never soggy. 2) Lime off heat cuts butter+sesame fat; acid last = bright, not bitter. 3) 6-min egg: jammy, rich, not heavy. Serve at once."""
 
 
 def write_entry(output_dir: str, text: str) -> str:
